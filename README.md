@@ -1,16 +1,14 @@
-## Hi there 👋
+### 👋 ¡Hola! Soy Daniel Neira Castañeda
 
-<!--
-**Skullcandu/Skullcandu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🛡️ **Estudiante de Ingeniería en Ciberseguridad** orientado a infraestructura defensiva y Blue Team.
+⚙️ Apasionado por la automatización de seguridad, el monitoreo continuo y la resolución de incidentes.
 
-Here are some ideas to get you started:
+#### 🛠️ Mi Stack Técnico
+* **SIEM e IDS/IPS:** Wazuh, Suricata
+* **Respuesta a Incidentes y Automatización:** Fail2Ban, Integraciones API (Telegram)
+* **Sistemas y Redes:** Administración Linux, Análisis de tráfico TCP/IP
+* **Análisis y Pruebas:** Nmap, Metasploit
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Contacto y Redes
+* **LinkedIn:** [Conecta conmigo aquí](https://www.linkedin.com/in/daniel-neira-castañeda-1222ba274)
+* **Email:** neirac.daniel@gmail.com
